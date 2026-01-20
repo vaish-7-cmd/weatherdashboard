@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="glass-header">
+  <h1 class="app-title">Let’s check today’s weather ☁️✨</h1>
+  <p class="app-subtitle">Real-time vibes from the sky</p>
+</header>
+<main class="app-layout">
+
+  <!-- 🔍 SEARCH SECTION (OWN GLASS CARD) -->
+  <section class="search-wrapper glass-card">
+    <div class="search-box">
+      <input
+        type="text"
+        id="cityInput"
+        placeholder="Search for a city..."
+      />
+      <button id="searchBtn">Search</button>
+    </div>
+  </section>
+
+  <!-- 🌦 WEATHER CONTENT -->
+  <section class="weather-layout">
+
+    <!-- LEFT SIDE -->
+    <div class="left-panel glass-card">
+      <h2 id="cityName"></h2>
+      </div>
+      <div class="description-card">
+      <h2 id="weatherMood" class="weather-mood"></p>
+</div>
+      <!-- Forecast will live here later -->
+      <!-- <div id="forecastContainer" class="forecast-grid"></div> -->
+    
+
+    <!-- RIGHT SIDE -->
+   <div class="right-panel glass-card hidden" id="weatherContainer">
+
+  <div class="stat-card glass-inner">
+    <span class="stat-icon">🌡️</span>
+    <p id="temperature"></p>
+  </div>
+
+  <div class="stat-card glass-inner">
+    <span class="stat-icon">💧</span>
+    <p id="humidity"></p>
+  </div>
+
+  <div class="stat-card glass-inner">
+    <span class="stat-icon">🌬️</span>
+    <p id="wind"></p>
+  </div>
+
+
+    </div>
+
+  </section>
+
+  <!-- Loading & Error -->
+  <div id="loading" class="hidden">Loading weather data...</div>
+  <div id="error" class="hidden"></div>
+
+</main>
+
+<section id="forecast" class="forecast hidden">
+  <!-- <h3>5-Day Forecast</h3> -->
+  <div id="forecastContainer" class="forecast-grid"></div>
+</section>
+
+
+  <footer>
+    <p>Built with ❤️ using JavaScript & OpenWeatherMap API</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
